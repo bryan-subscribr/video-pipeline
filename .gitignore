@@ -1,0 +1,7 @@
+.env
+*.mp3
+*.mp4
+*.log
+/vendor/
+/node_modules/
+.DS_Store
